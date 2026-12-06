@@ -1,0 +1,47 @@
+[
+  {
+    "fold": 1,
+    "train_samples": 2636,
+    "val_samples": 659,
+    "train_label_0": 684,
+    "train_label_1": 1952,
+    "val_label_0": 171,
+    "val_label_1": 488
+  },
+  {
+    "fold": 2,
+    "train_samples": 2636,
+    "val_samples": 659,
+    "train_label_0": 684,
+    "train_label_1": 1952,
+    "val_label_0": 171,
+    "val_label_1": 488
+  },
+  {
+    "fold": 3,
+    "train_samples": 2636,
+    "val_samples": 659,
+    "train_label_0": 684,
+    "train_label_1": 1952,
+    "val_label_0": 171,
+    "val_label_1": 488
+  },
+  {
+    "fold": 4,
+    "train_samples": 2636,
+    "val_samples": 659,
+    "train_label_0": 684,
+    "train_label_1": 1952,
+    "val_label_0": 171,
+    "val_label_1": 488
+  },
+  {
+    "fold": 5,
+    "train_samples": 2636,
+    "val_samples": 659,
+    "train_label_0": 684,
+    "train_label_1": 1952,
+    "val_label_0": 171,
+    "val_label_1": 488
+  }
+]

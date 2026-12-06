@@ -1,0 +1,11 @@
+torch>=2.1
+transformers>=4.46,<5
+accelerate>=0.26
+sentencepiece
+protobuf
+scikit-learn
+pandas
+numpy
+matplotlib
+google-genai     # step 5 (Gemini)
+openai           # step 5 (GPT)

@@ -1,0 +1,25 @@
+model,source,seed 42,seed 43,seed 44,mean,std
+infoxlm-base,eng,69.2,70.1,71.5,70.3,0.9
+mdeberta,eng,67.7,70.8,68.4,69.0,1.3
+mbert,eng,66.4,68.7,67.1,67.4,1.0
+xlm-r-base,eng,69.4,63.9,67.9,67.1,2.3
+infoxlm-base,arb,69.0,65.1,58.4,64.2,4.4
+labse,eng,63.2,61.1,60.8,61.7,1.1
+mdeberta,tur+arb,62.9,60.9,57.9,60.5,2.1
+xlm-r-base,tur+arb,53.4,70.4,56.6,60.1,7.3
+rembert,tur+arb,61.0,52.4,64.2,59.2,5.0
+infoxlm-base,tur+arb,55.6,58.0,58.9,57.5,1.4
+mbert,arb,62.1,58.9,44.2,55.1,7.8
+xlm-r-base,tur,56.2,50.5,53.6,53.4,2.3
+labse,tur+arb,48.4,56.0,55.1,53.1,3.4
+xlm-r-base,arb,48.8,60.0,45.4,51.4,6.2
+mdeberta,arb,51.9,53.7,48.0,51.2,2.4
+mdeberta,tur,49.2,53.4,49.6,50.7,1.9
+infoxlm-base,tur,52.0,56.1,44.0,50.7,5.0
+mbert,tur+arb,46.2,46.5,58.9,50.5,5.9
+labse,tur,40.9,44.6,47.1,44.2,2.5
+labse,arb,35.2,51.4,31.4,39.4,8.7
+rembert,tur,45.9,19.4,50.1,38.4,13.6
+mbert,tur,25.7,42.1,39.7,35.9,7.2
+rembert,arb,16.7,29.5,42.4,29.5,10.5
+rembert,eng,10.8,10.7,63.0,28.2,24.6

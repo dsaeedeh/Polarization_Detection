@@ -1,0 +1,5 @@
+Baseline,Weighted F1 %
+Binary: all polarized,63.0
+Binary: all non-polarized,10.7
+Categorization: all five categories,55.6
+Categorization: Political only,37.9

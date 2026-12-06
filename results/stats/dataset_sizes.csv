@@ -1,0 +1,7 @@
+Language,Split,Posts,Non-pol.,Polarized,political,racial/ethnic,religious,gender/sexual,other
+Persian,train,2372.0,615.0,1757.0,1039.6,56.6,230.8,144.8,577.4
+Persian,val,264.0,69.0,195.0,118.0,7.4,22.8,12.8,61.0
+Persian,test,659.0,171.0,488.0,289.4,16.0,63.4,39.4,159.6
+English,train,2676.0,1674.0,1002.0,996.0,264.0,106.0,67.0,121.0
+Turkish,train,2364.0,1209.0,1155.0,1057.0,400.0,360.0,113.0,114.0
+Arabic,train,3380.0,1868.0,1512.0,780.0,583.0,283.0,369.0,565.0

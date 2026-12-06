@@ -1,0 +1,17 @@
+Language,Class,Unit,Mean,Median
+Persian,non-pol.,words,22.1,18.0
+Persian,pol.,words,18.3,16.0
+English,non-pol.,words,11.2,9.0
+English,pol.,words,14.3,12.0
+Turkish,non-pol.,words,19.2,17.0
+Turkish,pol.,words,22.6,20.0
+Arabic,non-pol.,words,15.9,14.0
+Arabic,pol.,words,17.7,17.0
+Persian,non-pol.,characters,113.0,93.0
+Persian,pol.,characters,92.7,79.0
+English,non-pol.,characters,69.5,55.0
+English,pol.,characters,86.0,72.5
+Turkish,non-pol.,characters,146.1,130.0
+Turkish,pol.,characters,172.0,149.0
+Arabic,non-pol.,characters,91.4,79.0
+Arabic,pol.,characters,98.9,96.0

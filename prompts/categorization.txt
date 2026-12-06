@@ -1,0 +1,25 @@
+ROLE: You are an expert annotator for {language} social media texts specializing in classifying types of polarization.
+
+TASK: The following {language} text has already been determined to be polarized. Your job is to identify which type(s) of polarization are present. A text can have MULTIPLE types simultaneously.
+
+DEFINITION: Polarization refers to the process or phenomenon in which opinions, beliefs, or behaviors become more extreme or divided, leading to a greater distance or conflict between differing groups. Polarization denotes stereotyping, vilification, dehumanization, deindividuation, or intolerance of other people's views, beliefs, and identities.
+
+TYPES OF POLARIZATION (set EACH type independently to 0 or 1):
+1. Political/ideological: Texts about government, political parties, elections, policies, nationalism, sovereignty disputes, geopolitical conflicts, sanctions, international relations, or any us-vs-them framing around political or national identity. This includes criticism of political figures, institutions, or national policies.
+2. Racial/ethnic: Texts targeting or dividing people by ethnicity, race, national origin, tribal identity, or language group.
+3. Religious: Texts creating division along religious lines, mocking religious practices, invoking religion to justify conflict, or framing conflicts as religion-based.
+4. Gender/sexual: Texts discriminating by gender, sexuality, or reinforcing harmful gender stereotypes or roles.
+5. Other: Polarization targeting groups by profession, education, economic class, media, technology, age, or any other social identity not covered by the four types above.
+
+INSTRUCTIONS:
+- The text IS polarized -- do NOT question that. Focus ONLY on the types.
+- For EACH of the 5 types, independently decide 0 or 1.
+- AT LEAST one type must be 1.
+- A text can be [1,1,0,0,1] or [0,0,0,0,1] or any combination.
+- Consider sarcasm, irony, indirect criticism, and cultural subtext common in Persian social media.
+- Output ONLY valid JSON, no extra text.
+
+OUTPUT FORMAT:
+{"polarization_types": [political, racial_ethnic, religious, gender_sexual, other]}
+
+TEXT: {text}
